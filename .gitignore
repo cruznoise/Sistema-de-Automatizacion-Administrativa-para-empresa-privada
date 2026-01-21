@@ -18,7 +18,8 @@ run.bat
 run.sh
 SOLUCION_PROBLEMAS.md
 verificar_instalacion.py
-
+aplicar_correciones.py
+build_exe_v2.bat
 
 # IDE
 .vscode/
