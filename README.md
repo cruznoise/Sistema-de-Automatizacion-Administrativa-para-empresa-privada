@@ -12,14 +12,18 @@
 
 ### Interfaz Principal
 ![Pantalla Principal]
+<img width="1102" height="802" alt="Captura de pantalla 2026-01-21 125741" src="https://github.com/user-attachments/assets/e6f2089b-9b3a-4554-8467-567bbae5271f" />
+
 *Interfaz moderna y fácil de usar con validación en tiempo real*
 
 ### Agregar Gastos
-![Agregar Gasto]
+![Agregar Gasto]<img width="413" height="335" alt="Captura de pantalla 2026-01-21 125808" src="https://github.com/user-attachments/assets/bb181727-746d-4e02-a422-e395ab6a9bc3" />
+
 *Diálogo para captura rápida de gastos con validación*
 
 ### Documento Generado
-![Documento PDF]
+![Documento PDF]<img width="1146" height="658" alt="Captura de pantalla 2026-01-21 130555" src="https://github.com/user-attachments/assets/986b716c-11c7-4156-a653-d6b22a06b29f" />
+
 *Documento profesional generado automáticamente*
 
 ---
