@@ -10,6 +10,14 @@ env/
 app/
 assets/
 data/
+app_gui_v2.py
+build_exe_v2.py
+CHANGELOG.md
+create_bootstrap.py
+run.bat 
+run.sh
+SOLUCION_PROBLEMAS.md
+verificar_instalacion.py
 
 
 # IDE
