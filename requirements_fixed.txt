@@ -1,0 +1,16 @@
+# Core dependencies
+openpyxl==3.1.5
+pillow>=10.0.0
+
+# GUI
+tkcalendar>=1.6.1
+
+# PDF export (cross-platform)
+reportlab>=4.0.0
+
+# Excel automation (Windows only, optional)
+xlwings==0.32.1; sys_platform == 'win32'
+pywin32>=306; sys_platform == 'win32'
+
+# Building executable
+pyinstaller>=6.0.0
